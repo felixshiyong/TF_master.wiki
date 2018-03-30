@@ -1,10 +1,13 @@
 # Chap2: Reinforcement Learning
 
 ## Q Learning
-
-## DQN
+on policy
 
 ## Sarsa
+off policy
+State Action Reward State Action. 
+
+## DQN
 
 ## A3C
 
