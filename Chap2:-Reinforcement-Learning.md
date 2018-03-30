@@ -1,4 +1,4 @@
-#Chap2: Reinforcement Learning
+# Chap2: Reinforcement Learning
 
 ## Q Learning
 
