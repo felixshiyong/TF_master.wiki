@@ -3,6 +3,9 @@
 ## Q Learning
 on policy
 
+## TD learning
+Temporal difference learning
+
 ## Sarsa
 off policy
 State Action Reward State Action. 
