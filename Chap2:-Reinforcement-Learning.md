@@ -6,8 +6,8 @@ https://www.analyticsvidhya.com/blog/2016/12/getting-ready-for-ai-based-gaming-a
 https://www.analyticsvidhya.com/blog/2017/01/introduction-to-reinforcement-learning-implementation/<br/>
 
 ## David Silver Video Tutorial
-[David Huang list](https://www.youtube.com/playlist?list=PLV_1KI9mrSpGFoaxoL9BCZeen_s987Yxb)<br/>
-
+[David Silver list](https://www.youtube.com/playlist?list=PLV_1KI9mrSpGFoaxoL9BCZeen_s987Yxb)<br/>
+[David Silver PDF](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching.html)<br/>
 
 ## RL platforms
 [Google Deepmind Lab](https://deepmind.com/blog/open-sourcing-deepmind-lab/)<br/>
