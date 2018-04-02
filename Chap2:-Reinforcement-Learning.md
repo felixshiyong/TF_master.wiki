@@ -5,6 +5,11 @@
 https://www.analyticsvidhya.com/blog/2016/12/getting-ready-for-ai-based-gaming-agents-overview-of-open-source-reinforcement-learning-platforms/<br/>
 https://www.analyticsvidhya.com/blog/2017/01/introduction-to-reinforcement-learning-implementation/<br/>
 
+## RL platforms
+[Google Deepmind Lab](https://deepmind.com/blog/open-sourcing-deepmind-lab/)<br/>
+[Open AI GYM](https://gym.openai.com/)<br/>
+[OpenAI Universe](https://blog.openai.com/universe/)<br/>
+
 ## Q Learning
 on policy
 
