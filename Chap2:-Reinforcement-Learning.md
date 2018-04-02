@@ -5,6 +5,10 @@
 https://www.analyticsvidhya.com/blog/2016/12/getting-ready-for-ai-based-gaming-agents-overview-of-open-source-reinforcement-learning-platforms/<br/>
 https://www.analyticsvidhya.com/blog/2017/01/introduction-to-reinforcement-learning-implementation/<br/>
 
+## David Silver Video Tutorial
+[David Huang list](https://www.youtube.com/playlist?list=PLV_1KI9mrSpGFoaxoL9BCZeen_s987Yxb)<br/>
+
+
 ## RL platforms
 [Google Deepmind Lab](https://deepmind.com/blog/open-sourcing-deepmind-lab/)<br/>
 [Open AI GYM](https://gym.openai.com/)<br/>
